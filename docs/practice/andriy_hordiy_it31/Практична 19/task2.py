@@ -15,5 +15,4 @@ class Wallet:
 
 myWallet = Wallet("Andriy", 100)
 
-# print(myWallet.__balance)
 print(myWallet._Wallet__balance)
