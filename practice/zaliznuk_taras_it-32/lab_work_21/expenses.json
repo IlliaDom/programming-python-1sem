@@ -1,0 +1,104 @@
+[
+  {
+    "date": "2026-11-01",
+    "category": "food",
+    "amount": 120.5,
+    "comment": "Сільпо"
+  },
+  {
+    "date": "2026-11-02",
+    "category": "transport",
+    "amount": 8.0,
+    "comment": "Метро"
+  },
+  {
+    "date": "2026-11-03",
+    "category": "fun",
+    "amount": 250.0,
+    "comment": "Кіно"
+  },
+  {
+    "date": "2026-11-04",
+    "category": "food",
+    "amount": 95.3,
+    "comment": "Обід"
+  },
+  {
+    "date": "2026-11-05",
+    "category": "transport",
+    "amount": 45.0,
+    "comment": "Маршрутка"
+  },
+  {
+    "date": "2026-11-06",
+    "category": "food",
+    "amount": 5.5,
+    "comment": "Кава"
+  },
+  {
+    "date": "2026-11-07",
+    "category": "fun",
+    "amount": 300.0,
+    "comment": "Боулінг"
+  },
+  {
+    "date": "2026-11-08",
+    "category": "food",
+    "amount": 180.0,
+    "comment": "Вечеря"
+  },
+  {
+    "date": "2026-11-09",
+    "category": "transport",
+    "amount": 8.0,
+    "comment": "Метро"
+  },
+  {
+    "date": "2026-11-10",
+    "category": "food",
+    "amount": 60.0,
+    "comment": "Сніданок"
+  },
+  {
+    "date": "2026-11-11",
+    "category": "fun",
+    "amount": 150.0,
+    "comment": "Гра"
+  },
+  {
+    "date": "2026-11-12",
+    "category": "transport",
+    "amount": 70.0,
+    "comment": "Таксі"
+  },
+  {
+    "date": "2026-11-13",
+    "category": "food",
+    "amount": 9.99,
+    "comment": "Булочка"
+  },
+  {
+    "date": "2026-11-14",
+    "category": "food",
+    "amount": 210.0,
+    "comment": "Супермаркет"
+  },
+  {
+    "date": "2026-11-15",
+    "category": "fun",
+    "amount": 99.0,
+    "comment": "Підписка"
+  },
+  {
+    "date": "2026-11-16",
+    "category": "transport",
+    "amount": 25.0,
+    "comment": "Автобус"
+  },
+  {
+    "date": "2026-11-17",
+    "category": "food",
+    "amount": 55.0,
+    "comment": "Піца"
+  }
+]
