@@ -1,0 +1,9 @@
+2026-11-10 | food | 120 | Groceries
+2026-11-11 | transport | 35 | Bus
+2026-11-12 | shopping | 250 | Clothes
+2026-11-13 | food | 85 | Lunch
+2026-11-14 | entertainment | 180 | Cinema
+2026-11-15 | transport | 40 | Bus
+2026-11-16 | shopping | 300 | Shoes
+2026-11-17 | food | 146 | Groceries
+2026-11-18 | food | 100 | Lunch
