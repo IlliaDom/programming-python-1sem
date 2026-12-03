@@ -1,4 +1,4 @@
-# 28. (Л) Неперервна інтеграція (CI). GitHub Actions
+# 28. (Л) Неперервна інтеграція (Continuous Integration, CI). Знайомство з GitHub Actions
 
 ## Зміст лекції
 

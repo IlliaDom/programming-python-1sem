@@ -1,4 +1,4 @@
-# 31. (П15) Розгортання Flask REST API у Docker
+# 31. (П15) Розгортання Flask REST API у Docker: створення Dockerfile
 
 ## Мета роботи
 

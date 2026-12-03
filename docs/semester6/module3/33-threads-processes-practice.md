@@ -1,4 +1,4 @@
-# 33. (П16) Процеси та потоки: threading і multiprocessing
+# 33. (П16) Створення процесів та потоків (threading і multiprocessing)
 
 ## Мета роботи
 

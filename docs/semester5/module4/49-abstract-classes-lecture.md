@@ -1,4 +1,4 @@
-# 49. (Л) Абстрактні класи та інтерфейси (ABC — Abstract Base Classes)
+# 49. (Л) Абстрактні класи та інтерфейси (ABC – Abstract Base Classes)
 
 ## Зміст лекції
 

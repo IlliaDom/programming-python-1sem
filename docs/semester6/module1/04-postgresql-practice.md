@@ -1,4 +1,4 @@
-# 4. (П2) Python та PostgreSQL: бібліотека psycopg2
+# 4. (П2) Виконання завдань з Python та PostgreSQL. За допомогою бібліотеки psycopg2
 
 ## Мета роботи
 
