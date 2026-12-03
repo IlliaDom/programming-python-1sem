@@ -1,0 +1,81 @@
+
+[
+    {
+        "date": "2026-10-20",
+        "category": "Продукти",
+        "amount": 500,
+        "comment": "Покупки"
+    },
+    {
+        "date": "2026-10-21",
+        "category": "Транспорт",
+        "amount": 100,
+        "comment": "Поїздка"
+    },
+    {
+        "date": "2026-10-21",
+        "category": "Транспорт",
+        "amount": 100,
+        "comment": "Поїздка"
+    },
+    {
+        "date": "2026-10-22",
+        "category": "Обід",
+        "amount": 180,
+        "comment": ""
+    },
+    {
+        "date": "2026-10-22",
+        "category": "Мобільний зв'язок",
+        "amount": 250,
+        "comment": "Поповнення рахунку"
+    },
+    {
+        "date": "2026-10-23",
+        "category": "Канцелярія",
+        "amount": 120,
+        "comment": ""
+    },
+    {
+        "date": "2026-10-24",
+        "category": "Вода",
+        "amount": 30,
+        "comment": ""
+    },
+    {
+        "date": "2026-10-24",
+        "category": "Перекус",
+        "amount": 70,
+        "comment": ""
+    },
+    {
+        "date": "2026-10-25",
+        "category": "Проїзд",
+        "amount": 50,
+        "comment": ""
+    },
+    {
+        "date": "2026-10-26",
+        "category": "Фільм",
+        "amount": 200,
+        "comment": ""
+    },
+    {
+        "date": "2026-10-27",
+        "category": "Книга",
+        "amount": 350,
+        "comment": ""
+    },
+    {
+        "date": "2026-10-28",
+        "category": "Побутові товари",
+        "amount": 300,
+        "comment": ""
+    },
+    {
+        "date": "2026-10-29",
+        "category": "Кава",
+        "amount": 80,
+        "comment": ""
+    }
+]
