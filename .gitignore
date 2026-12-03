@@ -4,6 +4,8 @@ __pycache__/
 .venv/
 lecture/
 practice/
+plans/
+exam/
 node_modules/
 .claude/skills/
 .DS_Store
