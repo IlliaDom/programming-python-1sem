@@ -1,0 +1,56 @@
+[
+    {
+        "date": "2026-11-10",
+        "category": "food",
+        "amount": "120",
+        "description": "Groceries"
+    },
+    {
+        "date": "2026-11-11",
+        "category": "transport",
+        "amount": "35",
+        "description": "Bus"
+    },
+    {
+        "date": "2026-11-12",
+        "category": "shopping",
+        "amount": "250",
+        "description": "Clothes"
+    },
+    {
+        "date": "2026-11-13",
+        "category": "food",
+        "amount": "85",
+        "description": "Lunch"
+    },
+    {
+        "date": "2026-11-14",
+        "category": "entertainment",
+        "amount": "180",
+        "description": "Cinema"
+    },
+    {
+        "date": "2026-11-15",
+        "category": "transport",
+        "amount": "40",
+        "description": "Bus"
+    },
+    {
+        "date": "2026-11-16",
+        "category": "shopping",
+        "amount": "300",
+        "description": "Shoes"
+    },
+    {
+        "date": "2026-11-17",
+        "category": "food",
+        "amount": "146",
+        "description": "Groceries"
+    },
+    {
+        "date": "2026-11-18",
+        "category": "food",
+        "amount": "100",
+        "description": "Lunch"
+    }
+]
