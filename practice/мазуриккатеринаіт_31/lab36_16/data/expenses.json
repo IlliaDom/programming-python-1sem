@@ -1,0 +1,80 @@
+[
+  {
+    "date": "2026-10-04",
+    "category": "coffee",
+    "amount": 85.0,
+    "comment": "coffee"
+  },
+  {
+    "date": "2026-10-04",
+    "category": "food",
+    "amount": 200.0,
+    "comment": "groceries"
+  },
+  {
+    "date": "2026-10-05",
+    "category": "cafe",
+    "amount": 180.0,
+    "comment": "pizza"
+  },
+  {
+    "date": "2026-10-05",
+    "category": "transport",
+    "amount": 40.0,
+    "comment": "bus"
+  },
+  {
+    "date": "2026-10-06",
+    "category": "coffee",
+    "amount": 90.0,
+    "comment": "cappuccino"
+  },
+  {
+    "date": "2026-10-06",
+    "category": "food",
+    "amount": 150.0,
+    "comment": "supermarket"
+  },
+  {
+    "date": "2026-10-07",
+    "category": "cafe",
+    "amount": 250.0,
+    "comment": "lunch"
+  },
+  {
+    "date": "2026-10-07",
+    "category": "food",
+    "amount": 70.0,
+    "comment": "sweets"
+  },
+  {
+    "date": "2026-10-08",
+    "category": "shopping",
+    "amount": 220.0,
+    "comment": "cosmetics"
+  },
+  {
+    "date": "2026-10-08",
+    "category": "coffee",
+    "amount": 130.0,
+    "comment": "dessert"
+  },
+  {
+    "date": "2026-10-09",
+    "category": "shopping",
+    "amount": 300.0,
+    "comment": "clothes"
+  },
+  {
+    "date": "2026-10-10",
+    "category": "food",
+    "amount": 190.0,
+    "comment": "dinner"
+  },
+  {
+    "date": "2026-10-10",
+    "category": "food",
+    "amount": 150.0,
+    "comment": "lunch"
+  }
+]

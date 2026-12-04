@@ -3,7 +3,6 @@ env/
 __pycache__/
 .venv/
 lecture/
-practice/
 plans/
 exam/
 node_modules/
